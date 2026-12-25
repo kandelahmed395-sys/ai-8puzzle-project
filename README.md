@@ -45,7 +45,6 @@ ucs.py             Uniform Cost Search
 greedy.py          Greedy Best-First Search
 astar.py           A* Search
 main.py            Tkinter GUI — run this file
-puzzle_simple.py   The same project in a single file (no GUI modules needed)
 screenshots/       Screenshots taken from the demo video
 demo/              Short demo video of the program running
 ```
@@ -67,12 +66,6 @@ python main.py
 1. A shuffled board appears. Press **New Board** for another one, or type a board and press **Set Board**.
 2. Press one of the algorithm buttons: **BFS**, **DFS**, **UCS**, **Greedy**, **A\***.
 3. The GUI animates the solution step by step and shows the number of moves and expanded nodes.
-
-To run the single-file version instead:
-
-```bash
-python puzzle_simple.py
-```
 
 ## Results Comparison
 
